@@ -1,0 +1,88 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fafaf8;
+  color: #292929;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+}
+
+.container {
+  max-width: 640px;
+  margin: 65px auto;
+  padding: 0 22px;
+}
+
+.profile {
+  padding-bottom: 28px;
+  border-bottom: 1px solid #ddd;
+}
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: -0.5px;
+}
+
+.username {
+  margin: 3px 0 14px;
+  color: #777;
+  font-size: 14px;
+}
+
+.bio {
+  margin: 0;
+  font-size: 15px;
+}
+
+.post {
+  padding: 30px 0;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.date {
+  color: #888;
+  font-size: 13px;
+  margin: 0;
+}
+
+h2 {
+  font-size: 21px;
+  margin: 8px 0 18px;
+  letter-spacing: -0.3px;
+}
+
+.post p {
+  margin-bottom: 15px;
+}
+
+footer {
+  margin-top: 30px;
+  color: #999;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 35px auto;
+  }
+}
+figure {
+  margin: 22px 0;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+figcaption {
+  margin-top: 6px;
+  color: #888;
+  font-size: 13px;
+}
